@@ -1,0 +1,31 @@
+.container{
+    background-color: burlywood;
+    height:600px;
+    margin:150px;
+    padding-left:100px;
+    margin-left: 150px;
+    margin-right:150px;
+    margin-bottom:auto;
+    margin-top:auto
+}
+.container-1{
+     display:inline-block;
+     width:300px;
+    
+}
+.container-2{
+    display:inline-block;
+    width:300px;
+}
+.container-3{
+    display:inline-block;
+    width:300px;
+}
+.container-4{
+    display:inline-block;
+    width:300px;
+}
+img{
+    width:70%;
+    border-radius: 20px;
+}
